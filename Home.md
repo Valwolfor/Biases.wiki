@@ -2,58 +2,96 @@
 
 Welcome to the Biases wiki!
 
-I am Diego Felipe 🇨🇴, a psychologist enthusiast and nerd of the **Cognitive Biases** and **Social Psychology** 🧠. I have strong thoughts that these two topics can help us on our daily life and cope of best form the different situations that faced us 💪🏽.
+I am Diego Felipe 🇨🇴, a psychology enthusiast and a nerd of Cognitive Biases and Social Psychology 🧠. I strongly believe that these two topics can help us in our daily lives and cope with different situations that we face 💪🏽.
 
-Sometimes we forget that 💭 ¡we are animals! 😵‍💫 and.. as animals we have a special traits that make us the life more easy... 🤔 or that is the original idea. In our ancient life many of this bias was heuristics, a short-path for problem resolution ✅. And it seems as a very effective strategic to optimize the metal resources and generate fast action against the threat of the wild life. 
+Sometimes we forget that 💭 we are animals! 😵‍💫 and... as animals, we have special traits that make life easier for us... 🤔 or that was the original idea. In our ancient life, many of these biases were heuristics, a shortcut for problem resolution ✅. And it seemed like a very effective strategy to optimize mental resources and generate fast action against the threats of wildlife.
 
-But now... our jungle is little different 🙄 
+But now... our jungle is a little different 🙄.
 
 <!-- The image is resizing -->
 <p align="center">
 <img src="https://images.fastcompany.net/image/upload/w_1250,ar_16:9,c_fill,g_auto,f_auto,q_auto,fl_lossy/fc/3027823-poster-p-1-urban-jungle-street-view-adds-a-dose-of-wilderness-to-any-address.webp" width="50%"/>
 
-So that is the problem the currently world is really different to world of our ancients, and in recent history the changes have happened very fast to our capacity for [Phylogenetic] adaptation. The normal process of adaptation and emergence of the **Heuristics** I could see like this graph (in a very reduced and simplified way).
+So, that is the problem: the current world is really different from the world of our ancestors, and in recent history, the changes have happened very fast for [Phylogenetic] adaptation. The normal process of adaptation and emergence of **Heuristics** I could see like this graph (in a very reduced and simplified way).
 
 ```mermaid
 graph TD;
-    A[Problem in the environment] --> B[Adaptation];
-    B --> C[Generation of Adaptive Responses];
+    A[Problem in the environment] --> |Need| B[Adaptation];
+    B --> |Yes| C[Generation of Adaptive Responses];
     C --> D[Cognitive Resource Optimization];
     D --> E[Generation of Heuristics];
     E --> B;
-    B --> F[Succumb to the Problem];
+    B --> |No| F[Succumb to the Problem];
 
-style A fill:#f9f,stroke:#333,stroke-width:2px;
-    style B fill:#ccf,stroke:#f66,stroke-width:2px;
-    style C fill:#9f9,stroke:#333,stroke-width:2px;
-    style D fill:#f96,stroke:#333,stroke-width:2px;
-    style E fill:#f9f,stroke:#333,stroke-width:2px;
-    style F fill:#f66,stroke:#333,stroke-width:2px;
+   %%Styles. Can define by classes.
+
+    style A fill:#f4cd57,stroke:#333,stroke-width:2px;
+    style B fill:#f4cd57,stroke:#333,stroke-width:2px;
+ 
+    style C fill:#99ff99,stroke:#333,stroke-width:2px;
+    style D fill:#99ff99,stroke:#333,stroke-width:2px;
+    style E fill:#99ff99,stroke:#333,stroke-width:2px;
+
+    style F fill:#fc4242,stroke:#333,stroke-width:2px;
     style A, B, C, D, E, F text-align:center;
     style A, B, C, D, E, F text-wrap: wrap;
 
+
 ```
+</span>
 ---
 
-¡BUT! The currently world works some different... like this: This escenary is that transform a Heuristic to a **Cognitive Bias**. 
+BUT! The current world works somewhat differently... like this: This scene is what transforms a Heuristic into a **Cognitive Bias**. This occurs because adaptations take much time to be effective, but the changes follow one another.
+
 
 ```mermaid
 graph TD;
-    A[Problem in the environment] --> B[Adaptation];
-    B --> C[Generation of Adaptive Responses];
+    A[Problem in the environment] --> |Need| B[Adaptation];
+    B --> |Yes| C[Generation of Adaptive Responses];
     C --> D[New problem to cope];
     D --> F[Another problem to cope];
     F --> G[Cognitive Resource Optimization];
     G --> H[You're right, another problem];
     H --> I[Generation of Heuristics or readaptation obsolete];
-    I --> J;
-    B --> J[Succumb to the Problem];
+    I --> |Many changes, less adaptations| J;
+    B --> |No| J[Succumb to the Problem];
+
+%%Styles. Can define by classes.
+
+    style A fill:#f4cd57,stroke:#333,stroke-width:2px;
+    style B fill:#f4cd57,stroke:#333,stroke-width:2px;
+    style D fill:#f4cd57,stroke:#333,stroke-width:2px;
+    style F fill:#f4cd57,stroke:#333,stroke-width:2px;
+    style H fill:#f4cd57,stroke:#333,stroke-width:2px;
+ 
+    style C fill:#99ff99,stroke:#333,stroke-width:2px;
+    style G fill:#99ff99,stroke:#333,stroke-width:2px;
+    style I fill:#b7e9a1,stroke:#333,stroke-width:2px;
+
+    style J fill:#fc4242,stroke:#333,stroke-width:2px;
+    style A, B, C, D, E, F, G, H, I, J text-align:center;
+    style A, B, C, D, E, F G, H, I, J text-wrap: wrap;
 
 ```
 ---
 
-## Here some writes about of those Cognitive Biases.
+## Here some writings about those Cognitive Biases.
 
+There are MANY cognitive biases, and there are specialized biases depending on the  *mental process*. Some are difficult to differentiate from another, to the point they seem the same. Others are very clear and easy to distinguish or notice. All this depends on scientific investigation, its methods, the levels of evidence, and the number of studies.
 
+Here we discuss some biases with illustrative examples, external resources, and good humor 😆. You can explore this resource here:
 
-[Phylogenetic]: https://en.wikipedia.org/wiki/Phylogenetics
+ - [What is a Cognitive Bias?] a deep 🕳️ explanation about of biases.
+ - [The two systems 🧠] explanations give you a simple a interesting tool to introduce to the world of the Cogntive Science.
+ - [The Confirmation Bias], the first well-known bias that you can explore.
+ - [The Fraud of the Fraud], a little analysis about the accusations of fraud in the election for Congress of Colombia in 2022, and can Cognitive Science help us to understand better.
+ - [Vaccine against Desinformation 💉], a free and mandatory cognitive vaccine that prevents violence, social polarization, and autocrats in our democracies.
+
+And much more soon. 
+
+[Phylogenetic]: https://en.wikipedia.org/wiki/Phylogenetics 
+[What is a Cognitive Bias?]: ToOtherPage 
+[The two systems 🧠]: another
+[The Confirmation Bias]: YARA
+[The Fraud of the Fraud]: Scams
+[Vaccine against Desinformation 💉]: i_don´t_know.
