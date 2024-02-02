@@ -25,14 +25,14 @@ graph TD;
 
    %%Styles. Can define by classes.
 
-    style A fill:#f4cd57,stroke:#333,stroke-width:2px;
-    style B fill:#f4cd57,stroke:#333,stroke-width:2px;
+    style A fill:#f4cd57,stroke:#333,stroke-width:2px,color:#fff;
+    style B fill:#f4cd57,stroke:#333,stroke-width:2px,color:#fff;
  
-    style C fill:#99ff99,stroke:#333,stroke-width:2px;
-    style D fill:#99ff99,stroke:#333,stroke-width:2px;
-    style E fill:#99ff99,stroke:#333,stroke-width:2px;
+    style C fill:#99ff99,stroke:#333,stroke-width:2px,color:#fff;
+    style D fill:#99ff99,stroke:#333,stroke-width:2px,color:#fff;
+    style E fill:#99ff99,stroke:#333,stroke-width:2px,color:#fff;
 
-    style F fill:#fc4242,stroke:#333,stroke-width:2px;
+    style F fill:#fc4242,stroke:#333,stroke-width:2px,color:#fff;
     style A, B, C, D, E, F text-align:center;
     style A, B, C, D, E, F text-wrap: wrap;
 
@@ -58,17 +58,17 @@ graph TD;
 
 %%Styles. Can define by classes.
 
-    style A fill:#f4cd57,stroke:#333,stroke-width:2px;
-    style B fill:#f4cd57,stroke:#333,stroke-width:2px;
-    style D fill:#f4cd57,stroke:#333,stroke-width:2px;
-    style F fill:#f4cd57,stroke:#333,stroke-width:2px;
-    style H fill:#f4cd57,stroke:#333,stroke-width:2px;
+    style A fill:#f4cd57,stroke:#333,stroke-width:2px,color:#fff;
+    style B fill:#f4cd57,stroke:#333,stroke-width:2px,color:#fff;
+    style D fill:#f4cd57,stroke:#333,stroke-width:2px,color:#fff;
+    style F fill:#f4cd57,stroke:#333,stroke-width:2px,color:#fff;
+    style H fill:#f4cd57,stroke:#333,stroke-width:2px,color:#fff;
  
-    style C fill:#99ff99,stroke:#333,stroke-width:2px;
-    style G fill:#99ff99,stroke:#333,stroke-width:2px;
-    style I fill:#b7e9a1,stroke:#333,stroke-width:2px;
+    style C fill:#99ff99,stroke:#333,stroke-width:2px,color:#fff;
+    style G fill:#99ff99,stroke:#333,stroke-width:2px,color:#fff;
+    style I fill:#b7e9a1,stroke:#333,stroke-width:2px,color:#fff;
 
-    style J fill:#fc4242,stroke:#333,stroke-width:2px;
+    style J fill:#fc4242,stroke:#333,stroke-width:2px,color:#fff;
     style A, B, C, D, E, F, G, H, I, J text-align:center;
     style A, B, C, D, E, F G, H, I, J text-wrap: wrap;
 
