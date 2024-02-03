@@ -90,8 +90,8 @@ Here we discuss some biases with illustrative examples, external resources, and 
 And much more soon. 
 
 [Phylogenetic]: https://en.wikipedia.org/wiki/Phylogenetics 
-[What is a Cognitive Bias?]: ToOtherPage 
-[The two systems 🧠]: another
-[The Confirmation Bias]: YARA
-[The Fraud of the Fraud]: Scams
-[Vaccine against Desinformation 💉]: i_don´t_know.
+[What is a Cognitive Bias?]: https://github.com/Valwolfor/Biases/wiki/What-are-Cognitive-Biases%3F 
+[The two systems 🧠]: https://github.com/Valwolfor/Biases/wiki/The-Two-Systems
+[The Confirmation Bias]: https://github.com/Valwolfor/Biases/wiki/Confirmation-Bias
+[The Fraud of the Fraud]: https://github.com/Valwolfor/Biases/wiki/The-Fraud-of-the-Fraud
+[Vaccine against Desinformation 💉]: https://github.com/Valwolfor/Biases/wiki/Vaccinate-against-misinformation%3F
