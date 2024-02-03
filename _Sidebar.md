@@ -4,7 +4,7 @@
   - [Introduction]
   - [Some writings about those Cognitive Biases]
 
-# Some resources to understand the Cognitive Biases
+### Some resources to understand the Cognitive Biases
 - [What is a Cognitive Bias?]
 - [The two systems 🧠]
   - [Importance of the Two System for the Cognitive Biases]
@@ -18,7 +18,7 @@
   - [Final Notes]
 - [The Fraud of the Fraud] 🔜
 
-# Now, for what we came for: Cognitive Biases 🔜
+### Now, for what we came for: Cognitive Biases 🔜
 - [The Confirmation Bias]
 
 <!--Resources-->
