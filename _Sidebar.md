@@ -4,22 +4,22 @@
   - [Introduction]
   - [Some writings about those Cognitive Biases]
 
-- Some resources to understand the Cognitive Biases
-  - [What is a Cognitive Bias?]
-  - [The two systems 🧠]
-    - [Importance of the Two System for the Cognitive Biases]
-      - [why Two System]
-    - [What we should be consider?]
-  - [Vaccine against Desinformation 💉]
-    - [Misinformation]
-      - [Conspiracy Theories]
-      - [Some Conclusions]
-    - [Inoculation]
-    - [Final Notes]
-  - [The Fraud of the Fraud] 🔜
+# Some resources to understand the Cognitive Biases
+- [What is a Cognitive Bias?]
+- [The two systems 🧠]
+  - [Importance of the Two System for the Cognitive Biases]
+    - [why Two System]
+  - [What we should be consider?]
+- [Vaccine against Desinformation 💉]
+  - [Misinformation]
+    - [Conspiracy Theories]
+    - [Some Conclusions]
+  - [Inoculation]
+  - [Final Notes]
+- [The Fraud of the Fraud] 🔜
 
-- Now, for what we came for: Cognitive Biases 🔜
-  - [The Confirmation Bias]
+# Now, for what we came for: Cognitive Biases 🔜
+- [The Confirmation Bias]
 
 <!--Resources-->
 [Home]: https://github.com/Valwolfor/Biases/wiki/Home
