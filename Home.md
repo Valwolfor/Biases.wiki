@@ -83,8 +83,8 @@ Here we discuss some biases with illustrative examples, external resources, and 
 
  - [What is a Cognitive Bias?] a deep 🕳️ explanation about of biases.
  - [The two systems 🧠] explanations give you a simple a interesting tool to introduce to the world of the Cogntive Science.
- - [The Confirmation Bias], the first well-known bias that you can explore.
- - [The Fraud of the Fraud], a little analysis about the accusations of fraud in the election for Congress of Colombia in 2022, and can Cognitive Science help us to understand better.
+ - 🔜 [The Confirmation Bias], the first well-known bias that you can explore.
+ - 🔜 [The Fraud of the Fraud], a little analysis about the accusations of fraud in the election for Congress of Colombia in 2022, and can Cognitive Science help us to understand better.
  - [Vaccine against Desinformation 💉], a free and mandatory cognitive vaccine that prevents violence, social polarization, and autocrats in our democracies.
 
 And much more soon. 
