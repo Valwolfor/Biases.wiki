@@ -4,9 +4,6 @@ Welcome to the Biases wiki!
 
 I am Diego Felipe 🇨🇴, a psychology enthusiast and a nerd of Cognitive Biases and Social Psychology 🧠. I strongly believe that these two topics can help us in our daily lives and cope with different situations that we face 💪🏽.
 
->[!NOTE]
->Esto es una nota.
-
 Sometimes we forget that 💭 we are animals! 😵‍💫 and... as animals, we have special traits that make life easier for us... 🤔 or that was the original idea. In our ancient life, many of these biases were heuristics, a shortcut for problem resolution ✅. And it seemed like a very effective strategy to optimize mental resources and generate fast action against the threats of wildlife.
 
 But now... our jungle is a little different 🙄.
