@@ -4,20 +4,12 @@ Development involves integral work, dealing with the understanding of its histor
 It's easy to attempt to find a path towards the explicit, the concrete, the already clearly defined; but reality requires
 a bit more. That "bit more" has a lot to do with solving problems.
 
-<div class="row align-items-center">
-    <div class="col-md-8">
-        Yes, exactly this. Look beyond, a bit deeper, find everything that is beneath the surface. This demands perspective, and to achieve good perspective, it's essential to have a broad framework.
-    </div>
-    <div class="col-md-4">
-        <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Valwolfor/Biases/assets/92340758/63e2cb10-271f-4d6d-a767-f6abf992ae2e">
-            <source media="(prefers-color-scheme: light)" srcset="https://github.com/Valwolfor/Biases/assets/92340758/63e2cb10-271f-4d6d-a767-f6abf992ae2e">
-            <img alt="Iceberg of code" src="https://github.com/Valwolfor/Biases/assets/92340758/63e2cb10-271f-4d6d-a767-f6abf992ae2e" class="img-fluid rounded">
-        </picture>
-    </div>
-</div>
-
-
+<table>
+  <tr>
+    <td>Yes, exactly this. Look beyond, a bit deeper, find everything that is beneath the surface. This demands perspective, and to achieve good perspective, it's essential to have a broad framework.</td>
+    <td><img alt="Iceberg of code" src="https://github.com/Valwolfor/Biases/assets/92340758/63e2cb10-271f-4d6d-a767-f6abf992ae2e" ></td>
+  </tr>
+</table>
 
 ## Before Solving, Understanding.
 
@@ -31,13 +23,13 @@ Now, let's take a little perspective. In the same way that we as living beings a
 different contexts, one within the other, the code is also part of elements or circles that contain and integrate larger ones.
 This gives us an insight into understanding the complexity and how we can face it.
 
-![cicles_third.png](..%2F..%2F..%2FPictures%2Fcicles_third.png)
+![circles_vermas](https://github.com/Valwolfor/Biases/assets/92340758/b695261b-171a-4225-9da9-dfa36bcbd3cb)
 
 ## Tools for Problem Solving
 
 Let's take a broad framework to understand and solve the problems that arise in development-related environments. It is important to find a way to make optimal use of our resources (we don't have to be machines that solve everything at once), which facilitates the process and smooths the path for us. Therefore, we must not lose sight of this:
 
->In the work world, things usually go at a thousand miles per hour... Many things to do, deadlines, different types of tasks, many people sking you for different things :exploding_head:
+>In the work world, things usually go at a thousand miles per hour... Many things to do, deadlines, different types of tasks, many people asking you for different things :exploding_head:
 >
 >Maribel Corrales
 
@@ -60,20 +52,23 @@ Cynefin proposes a [framework] that begins with the reflection that the aggregat
 - **Disorder**: Disorder is the realm of ambiguity and confusion. It occurs when it's unclear which domain a situation belongs to or when multiple domains overlap.
 
 Here you can see a summary of the elements and their expected process.
-<div style="display: flex; align-items: center;">
-    <div style="flex: 1;">
-        <img src="images/Cynefin_framework.png" alt="Esquema de Cynefin" style="width: 90%; border-radius: 5px;">
-    </div>
-    <div style="flex: 1;">
-        <img src="images/cynefin_cycle.png" alt="Ciclo de Cynefin" style="width: 90%; border-radius: 5px;">
-    </div>
-</div>
 
-We could summarize it as follows: Know where you are (what type of problem is it?), Pick the right approach (choose the best way to deal with it),
-Take action (follow procedures, conduct research, try new ideas, or stabilize), Learn and adapt (continuously improve and respond effectively to changes).
-<div>
-    <img src="images/cynefin-decision-making-board.jpg" alt="Tablero de toma de decisiones de Cynefin" style="width: 100%; border-radius: 5px;">
-</div>
+<table>
+  <tr>
+    <td><img alt="Cynefin_framework" src="https://github.com/Valwolfor/Biases/assets/92340758/a5093c08-10ed-4160-9c91-e8a79beb0196" ></td>
+    <td><img alt="cynefin_cycle" src="https://github.com/Valwolfor/Biases/assets/92340758/5c18e77f-29ce-4017-8dab-cfd1bd4490f3"></td>
+  </tr>
+</table>
+
+---
+
+We could summarize it as follows: 
+- Know where you are (what type of problem is it?) .
+- Pick the right approach (choose the best way to deal with it).
+- Take action (follow procedures, conduct research, try new ideas, or stabilize).
+- Learn and adapt (continuously improve and respond effectively to changes).
+
+![cynefin-decision-making-board](https://github.com/Valwolfor/Biases/assets/92340758/0d9cafb4-ea87-4554-b403-094f05ba8fe1)
 
 Check out this resource if you want a [deeper understanding].
 
@@ -82,9 +77,10 @@ You might now think that generating repetitive processes is the way to go, which
 
 There's also a concept that will help you improve your awareness when making decisions: [Cognitive Biases]. We could say that these are cognitive shortcuts we use to deal with the countless stimuli and situations that arise in our social dynamics as living beings. There are many of them, so don't waste your time trying to memorize them all. They're inevitable, but it's important to investigate and learn to identify them. Here's an example of the [Framing Effect] where you can learn a little more about it.
 
-![framing.jpg](images%2Fframing.jpg)
+![framing](https://github.com/Valwolfor/Biases/assets/92340758/3c3044c8-8454-4598-a016-ec6008136276)
 
->[!HINT] It's essential to understand that nothing exists in isolation from its context, and every system is open and constantly feeds back, leading to ongoing change. 
+>[!IMPORTANT]  
+>It's essential to understand that nothing exists in isolation from its context, and every system is open and constantly feeds back, leading to ongoing change. 
 
 [Here video fragment]
 
