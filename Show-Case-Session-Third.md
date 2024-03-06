@@ -35,7 +35,7 @@ Let's take a broad framework to understand and solve the problems that arise in 
 
 This process of constant and varied demands requires good management and prioritization, not giving more attention to what doesn't need it and investing our resources where it really matters.
 
-Cynefin proposes a [framework] that begins with the reflection that the aggregation of different elements to be understood generates disorder/confusion, and we can give it order. Understanding and using four categories: simple, complicated, chaotic, and complex. These elements are not clearly limited or totally interdependent on each other, so the lines are not straight and well-defined.
+We propose the Cynefin [framework] that begins with the reflection that the aggregation of different elements to be understood generates disorder/confusion, and we can give it order. Understanding and using four categories: simple, complicated, chaotic, and complex. These elements are not clearly limited or totally interdependent on each other, so the lines are not straight and well-defined.
 
 - **Simple**: In the simple domain, cause and effect relationships are clear and predictable. Solutions are often straightforward and can be determined through best practices or established procedures. However, it's important to note that what may initially seem simple can become chaotic if control is lost.
 
